@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family: Tahoma, Arial;
+}
+.repose-container {
+    width: 800px;
+    background-color: #f6f6f6;
+    margin: auto;
+}
+.repose-container .get-repos {
+    padding: 20px;
+    display: flex;
+    background-color: #eee;
+}
+.repose-container .get-repos input {
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    font-size: 20px;
+    height: 54px;
+}
+.repose-container .get-repos input:focus {
+    outline: 2px solid #F44336;
+}
+.repose-container .get-repos .get-button {
+    width: 140px;
+    margin-left: 10px;
+    height: 54px;
+    background-color: #F44336;
+    color: #fff;
+    line-height: 54px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+}
+.repose-container .show-data {
+    padding: 20px;
+    background-color: #e0e0e0;
+}
+.repose-container .show-data .repo-box {
+    background-color: #fff;
+    padding: 15px;
+}
+.repose-container .show-data .repo-box:not(:last-child) {
+    margin-bottom: 5px;
+}
+.repose-container .show-data .repo-box a,
+.repose-container .show-data .repo-box span {
+    float: right;
+    margin-left: 4px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 12px;
+    width: 90px;
+    text-align: center;
+    padding: 4px;
+}
+.repose-container .show-data .repo-box a {
+    text-decoration: none;
+    background-color: #E91E63;
+}
+.repose-container .show-data .repo-box span {
+    background-color: #009688;
+}
+/* Media Query */
+@media (max-width: 767px) {
+    .repose-container {
+        width: 100%;
+        padding: 10px;
+    }
+    .repose-container .get-repos {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+    .repose-container .get-repos .get-button {
+        width: 100%;
+        margin-left: 0; 
+    }
+    .repose-container .show-data .repo-box {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        text-align: center; 
+    }
+    .repose-container .show-data .repo-box a,
+    .repose-container .show-data .repo-box span {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+        padding: 8px;
+        font-size: 14px;
+    }
+}
